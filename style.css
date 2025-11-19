@@ -1,0 +1,160 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* body{
+    display: flex;
+    justify-content: center;
+} */
+
+.container {
+    margin-top: 30px;
+    width: 90%;
+    height: 600px;
+}
+
+.container h1 {
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding-top: 10px;
+
+}
+
+label {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 30px;
+}
+
+.items {
+    margin-bottom: 20px;
+}
+
+#name {
+    width: 90%;
+    height: 30px;
+    margin-left: 48px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#email {
+    width: 90%;
+    margin-left: 48px;
+    height: 30px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#address {
+    width: 90%;
+    margin-left: 48px;
+    height: 30px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#gender {
+    width: 15%;
+    height: 30px;
+
+
+
+}
+
+#phone-number {
+    width: 90%;
+    border: none;
+    border-bottom: 1px solid black;
+    height: 30px;
+    margin-left: 50px;
+
+}
+
+#status {
+    width: 15%;
+    height: 30px;
+
+}
+
+#state {
+    width: 90%;
+    height: 30px;
+    margin-left: 50px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#Age {
+    width: 90%;
+    height: 30px;
+    margin-left: 50px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#Occupation {
+    width: 90%;
+    height: 30px;
+    margin-left: 50px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#nationality {
+    width: 90%;
+    height: 30px;
+    margin-left: 50px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#Signature {
+    width: 15%;
+    position: relative;
+    left: 900px;
+    top: 30px;
+    height: 30px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 3px solid black;
+
+
+}
+
+@media screen and (max-width:768px) {
+    #Signature {
+        position: relative;
+        left: 100px;
+        width: 40%;
+
+    }
+
+    #gender {
+        width: 10%;
+        height: 19px;
+
+    }
+
+    #status {
+        width: 8%;
+        height: 20px;
+
+    }
+    label {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+}
