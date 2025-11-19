@@ -132,6 +132,18 @@ label {
 
 
 }
+.introduction h1{
+    text-align: center;
+    margin-top: 20px;
+    justify-content: center;
+    font-weight: bold;
+}
+.introduction h2{
+    margin-bottom: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 20px;
+    margin-top: 25px;
+}
 
 @media screen and (max-width:768px) {
     #Signature {
